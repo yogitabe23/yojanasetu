@@ -351,7 +351,7 @@ python test_retrieval.py
 
 ## 👩‍💻 Author
 
-**Samia Sharif**
+**Yogita**
 
 B.Tech Computer Science Engineering  
 Thapar Institute of Engineering & Technology
